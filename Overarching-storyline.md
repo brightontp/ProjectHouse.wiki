@@ -1,0 +1,5 @@
+The game follows an old man(the player character), as he returns to his old childhood home. However, due his ongoing battle with dementia, and lifelong memory issues, he does not remember what his life was like here, or what role this played in his life, and so the point of the game is to guide him through the house, solving a series of simple puzzles as he moves from room to room, collecting memories. 
+
+These memories tell the stories of damaged household fully breaking apart. Early on in the story, it is shown that the mother of the family was left alone after her husband and her surviving son left her, due to the death of their youngest child, as well as long-term issues between the two over her obsession with her work. Following this, the mother descents into insanity, resulting into her renovating the house into 
+
+Initially, the story is framed from the perspective 
