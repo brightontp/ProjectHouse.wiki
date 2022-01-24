@@ -1,0 +1,1 @@
+Current thought of movement: Porch -> kitchen -> porch -> living room -> bedroom
